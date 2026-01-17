@@ -1,0 +1,586 @@
+
+body 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #2d3541;
+}
+.ludo {
+    width: 365px;
+    height: 365px;
+    background-color:rgb(189, 179, 179);
+}
+ .ludo .tete {    
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: space-between;
+}
+.ludo .tete .ludo1 {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    background-color:rgb(179, 194, 50);
+}
+.ludo .tete .ludo2 {
+    width: 65px;
+    height: 150px;
+    border: 1px solid black;
+    align-content: flex-start;
+
+}
+.ludo .tete .ludo3 {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    background-color:rgb(222, 129, 129);
+
+}
+.ludo .corps {    
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    align-items: center;
+}
+.ludo .corps .ludo4 {
+    width: 150px;
+    height: 65px;
+    border: 1px solid black;
+    justify-items: start;
+
+}
+ 
+.ludo .corps .ludo5 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 63px;
+        border: 1px solid black;
+}
+.ludo5 .triangle {
+    width: 0px;
+    height: 0px;
+    border-left: 30px solid yellow;
+    border-right: 30px solid blue;
+    border-top: 30px solid red;
+    border-bottom: 30px solid green;
+}
+.ludo .corps .ludo6 {
+    width: 150px;
+    height: 65px;
+    border: 1px solid black;
+    justify-items: end;
+}
+.ludo .que {    
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: space-between;
+}
+.ludo .que .ludo7 {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    background-color:rgb(118, 203, 125);
+
+}
+.ludo .que .ludo8 {
+    width: 65px;
+    height: 150px;
+    border: 1px solid black;
+    align-content: end;
+}
+.ludo .que .ludo9 {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    background-color:rgb(102, 108, 160);
+
+}
+.ludo2 input[type="button"] {
+    align-content: stretch;
+    width: 21.7px;
+    height: 23px;
+    margin-bottom: -1px;
+    margin-top: -1px;
+    margin-left: -3.1px;
+    box-shadow: -5px -5px 10px black;
+}
+.ludo4 input[type="button"] {
+    align-content: stretch;
+    width: 23px;
+    height: 21.7px;
+    margin-bottom: -1px;
+    margin-top: -2.5px;
+    margin-left: -1.5px;
+    box-shadow: -5px -5px 10px black;
+    
+}
+.corps .ludo6 input[type="button"] {
+    justify-content: space-between;
+    width: 23px;
+    height: 21.7px;
+    margin-bottom: -1px;
+    margin-top: -2.5px;
+    margin-left: -1.5px;
+    box-shadow: -5px -5px 10px black;
+
+}
+.ludo8 input[type="button"] {
+    align-content: space-around;
+    width: 21.7px;
+    height: 23px;
+    margin-bottom: -1.1px;
+    margin-top: -1px;
+    margin-left: -3.1px;
+    box-shadow: -5px -5px 10px black;
+
+}
+#rond {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-items: center;
+}
+.ludo1 .rond1 {
+    width: 25px;
+    height: 25px;
+    border: -10px black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -10px 20px black;
+border-bottom: 5px;
+}
+.ludo1 .rond2 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo1 .rond3 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo1 .rond4 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo3 .rond1 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo3 .rond2 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo3 .rond3 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo3 .rond4 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo7 .rond1 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo7 .rond2 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo7 .rond3 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo7 .rond4 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo9 .rond1 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+}
+.ludo9 .rond2 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+
+}
+.ludo9 .rond3 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+
+
+}
+.ludo9 .rond4 {
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #2d3541;
+    box-shadow: -10px -5px 20px black;
+}
+#maisonR {
+    background-color:rgb(219, 30, 30);
+}
+#maisonJ {
+    background-color:rgb(188, 219, 30);
+}
+#maisonB {
+    background-color:rgb(30, 49, 219);
+}
+#maisonV {
+    background-color:rgb(27, 198, 41);
+}
+
+.joueur .form1 {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    box-shadow: -20px -10px 10px black;
+    background-color: rgb(201, 196, 51);
+}
+.joueur .form2 {
+    margin-left: -2px;
+    width: 15px;
+    height: 4px;
+    border-radius: 10px;
+    box-shadow: -20px -10px 10px black;
+    background-color:  rgb(201, 196, 51);
+}
+.joueur .form3 {
+    margin-top: -5px;
+    margin-left: -5px;
+    width: 3px;
+    height: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 10px 20px 5px black;
+    background-color: rgb(201, 196, 51);
+    transform: rotate(+45deg);
+} 
+.joueur .form4 {
+    margin-top: -10px;
+    margin-left: 15px;
+    width: 3px;
+    height: 11px;
+    border-radius: 10px;
+    background-color: rgb(201, 196, 51);
+    transform: rotate(-45deg);
+}
+.joueur .form5 {
+    margin-left: -3px;
+    margin-top: -10px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50% 48% 55% 45% / 16% 15% 85% 84%;
+    background-color:  rgb(201, 196, 51);
+}
+.joueur .form6 {
+    margin-left: 10px;
+    margin-top: -5px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px -8px 10px 0px black;
+
+    background-color:  rgb(201, 196, 51);
+    transform: rotate(-20deg);
+}
+.joueur .form7 {
+    margin-top: -17px;
+    margin-left: -1px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px 10px 10px 0px black;
+    background-color:  rgb(201, 196, 51);
+    transform: rotate(+20deg);
+}
+.joueur1 .form1 {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    box-shadow: -20px -10px 10px black;
+    background-color: rgb(232, 78, 27);
+}
+.joueur1 .form2 {
+    margin-left: -2px;
+    width: 15px;
+    height: 4px;
+    border-radius: 10px;
+    box-shadow: -20px -10px 10px black;
+    background-color: rgb(232, 78, 27);
+}
+.joueur1 .form3 {
+    margin-top: -5px;
+    margin-left: -5px;
+    width: 3px;
+    height: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 10px 20px 5px black;
+    background-color: rgb(232, 78, 27);
+    transform: rotate(+45deg);
+} 
+.joueur1 .form4 {
+    margin-top: -10px;
+    margin-left: 15px;
+    width: 3px;
+    height: 11px;
+    border-radius: 10px;
+    background-color: rgb(232, 78, 27);
+    transform: rotate(-45deg);
+}
+.joueur1 .form5 {
+    margin-left: -3px;
+    margin-top: -10px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50% 48% 55% 45% / 16% 15% 85% 84%;
+    background-color: rgb(232, 78, 27);
+}
+.joueur1 .form6 {
+    margin-left: 10px;
+    margin-top: -5px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px -8px 10px 0px black;
+
+    background-color: rgb(232, 78, 27);
+    transform: rotate(-20deg);
+}
+.joueur1 .form7 {
+    margin-top: -17px;
+    margin-left: -1px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px 10px 10px 0px black;
+    background-color:rgb(232, 78, 27);
+    transform: rotate(+20deg);
+}
+.joueur2 .form1 {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    box-shadow: -20px -10px 10px black;
+    background-color: rgb(54, 201, 51);
+}
+.joueur2 .form2 {
+    margin-left: -2px;
+    width: 15px;
+    height: 4px;
+    border-radius: 10px;
+    box-shadow: -20px -10px 10px black;
+    background-color:  rgb(54, 201, 51);
+}
+.joueur2 .form3 {
+    margin-top: -5px;
+    margin-left: -5px;
+    width: 3px;
+    height: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 10px 20px 5px black;
+    background-color: rgb(54, 201, 51);
+    transform: rotate(+45deg);
+} 
+.joueur2 .form4 {
+    margin-top: -10px;
+    margin-left: 15px;
+    width: 3px;
+    height: 11px;
+    border-radius: 10px;
+    background-color: rgb(54, 201, 51);
+    transform: rotate(-45deg);
+}
+.joueur2 .form5 {
+    margin-left: -3px;
+    margin-top: -10px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50% 48% 55% 45% / 16% 15% 85% 84%;
+    background-color:  rgb(54, 201, 51);
+}
+.joueur2 .form6 {
+    margin-left: 10px;
+    margin-top: -5px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px -8px 10px 0px black;
+
+    background-color:  rgb(54, 201, 51);
+    transform: rotate(-20deg);
+}
+.joueur2 .form7 {
+    margin-top: -17px;
+    margin-left: -1px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px 10px 10px 0px black;
+    background-color:  rgb(54, 201, 51);
+    transform: rotate(+20deg);
+}
+.joueur3 .form1 {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    box-shadow: -20px -10px 10px black;
+    background-color: rgb(51, 116, 201);
+}
+.joueur3 .form2 {
+    margin-left: -2px;
+    width: 15px;
+    height: 4px;
+    border-radius: 10px;
+    box-shadow: -20px -10px 10px black;
+    background-color:  rgb(51, 116, 201);
+}
+.joueur3 .form3 {
+    margin-top: -5px;
+    margin-left: -5px;
+    width: 3px;
+    height: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 10px 20px 5px black;
+    background-color: rgb(51, 116, 201);
+    transform: rotate(+45deg);
+} 
+.joueur3 .form4 {
+    margin-top: -10px;
+    margin-left: 15px;
+    width: 3px;
+    height: 11px;
+    border-radius: 10px;
+    background-color: rgb(51, 116, 201);
+    transform: rotate(-45deg);
+}
+.joueur3 .form5 {
+    margin-left: -3px;
+    margin-top: -10px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50% 48% 55% 45% / 16% 15% 85% 84%;
+    background-color:  rgb(51, 116, 201);
+}
+.joueur3 .form6 {
+    margin-left: 10px;
+    margin-top: -5px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px -8px 10px 0px black;
+
+    background-color:  rgb(51, 116, 201);
+    transform: rotate(-20deg);
+}
+.joueur3 .form7 {
+    margin-top: -17px;
+    margin-left: -1px;
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    box-shadow: -20px 10px 10px 0px black;
+    background-color:  rgb(51, 116, 201);
+    transform: rotate(+20deg);
+}
+.joueur {
+    margin-top: -17px;
+    margin-left: 5px;
+}
+.joueur1 {
+    margin-top: -17px;
+    margin-left: 5px;
+}
+.joueur2 {
+    margin-top: -17px;
+    margin-left: 5px;
+}
+.joueur3 {
+    margin-top: -17px;
+    margin-left: 5px;
+}
+#etoil {
+    width: 22px;
+    height: 23px;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    background-color: blue;
+}
+.kodia {
+    width: 80px;
+    height: 80px;
+    border: 2px black;
+    background-color: aliceblue;
+    margin-bottom: -480px;
+}
